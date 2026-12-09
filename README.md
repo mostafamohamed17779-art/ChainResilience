@@ -45,26 +45,38 @@ Keep raw files untouched, share progress early, and keep the scope focused on wh
 
 -> Roles & Responsibilities
 Mostafa Mohamed Hassanien: Builds Excel sheets, helps put together the presentation slides, and writes the project documentation and GitHub README.
+
 Nada Tarek Berges: Coordinates team tasks and progress, builds parts of the Power BI dashboard, helps with the cover page, and handles data modeling and KPI calculations.
+
 Maryem Yasser Sabry: Works on the Power BI dashboard, runs the Python analysis, and pulls out the key insights and recommendations.
+
 Ahmed Naser Abdel Meneam: Helps build the Power BI dashboard, cleans and prepares the data, assists with the cover page, and works on data modeling and KPI calculations.
+
 Salma Waleed Elhassafi: Works on the Excel sheets, helps build the presentation slides, and assists with quality assurance and integrating the work.
+
 Maryem Magdy Kamel: Helps build the presentation slides, cleans and prepares the data, and works on the cover page.
 
 —--------------------------------------------------------
 
 -> KPIs
 Total Sales ($2,741,382): Overall revenue generated across all tracked shipments.
+
 Total Shipments (5,000): Total number of shipments recorded in the dataset.
+
 Average Shipment Value ($548.28): Mean sales amount per shipment.
+
 Completion Rate (62.3% — 3,113 shipments): Share of shipments completed successfully out of the total.
+
 Undelivered Rate (37.7% — 1,886 shipments): Share of shipments not yet delivered, useful for spotting delays.
+
 Return Rate (5.0% — 248 shipments): Share of shipments returned across the dataset.
+
 Product, Country & Sales Rep Breakdown: Sales and delivery comparison across products, regions, and sales reps.
 
 —--------------------------------------------------------
 
 -> DEPI Data Analytics Track Instructor
+
 ENG/KAREEM BAKLI
 
 ---------------------------------------------------------
